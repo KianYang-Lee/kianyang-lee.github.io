@@ -4,6 +4,7 @@ const BlogSchema = z.object({
   category: z.string(),
   datePublished: z.date(),
   lastUpdated: z.date(),
+  goPlaygroundUrl: z.string().optional(),
 });
 
 const blogCollection = defineCollection({

@@ -2,7 +2,7 @@
 category: 'golang'
 publishedDate: 2025-05-12
 lastUpdated: 2025-05-12
-goPlaygroundUrl: https://go.dev/play/p/duRF5gXJEP
+goPlaygroundUrl: https://go.dev/play/p/duRF5gXJEP.go
 ---
 
 ## Go Playground Example
