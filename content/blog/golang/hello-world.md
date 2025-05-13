@@ -10,17 +10,7 @@ goPlaygroundUrl: https://go.dev/play/p/duRF5gXJEP.go
 You can run the code below in the Go Playground:
 
 ```go
-import pkg.go.g
-
-fmt.Println("abc")
+<GO_PLAYGROUND_CONTENT>
 ```
 
-{{ $doc.goPlaygroundContent || 'World'}}
-
-::BlogPre
-
-{{ $doc.goPlaygroundContent }}
-
-::
-
-'GO_PLAYGROUND_CONTENT='
+Or you can try it out at [Go Playground](goPlaygroundUrl)
